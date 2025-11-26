@@ -1,0 +1,7 @@
+"payment_id","amount","payment_type"
+601,"10",Card
+602,"6",Cash
+603,"8",Apple Pay
+604,"5",Card
+605,"7",Cash
+606,"9",Apple Pay
